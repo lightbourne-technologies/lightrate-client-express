@@ -1,0 +1,51 @@
+{
+  "name": "lightrate-client-express",
+  "version": "1.0.0",
+  "description": "Express middleware for LightRate API rate limiting with local token buckets",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "npm run build:cjs && npm run build:esm && npm run build:types",
+    "build:cjs": "tsc",
+    "build:esm": "tsc --module es2015 --outDir dist/esm && node -e \"require('fs').writeFileSync('dist/esm/package.json', '{\\\"type\\\": \\\"module\\\"}')\" && mv dist/esm/index.js dist/index.esm.js && mv dist/esm/index.d.ts dist/index.esm.d.ts && rm -rf dist/esm",
+    "build:types": "tsc --declaration --emitDeclarationOnly --outDir dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "express",
+    "middleware",
+    "rate-limiting",
+    "lightrate",
+    "throttling",
+    "token-bucket"
+  ],
+  "author": "Lightbourne Technologies",
+  "license": "MIT",
+  "peerDependencies": {
+    "express": "^4.0.0 || ^5.0.0"
+  },
+  "dependencies": {
+    "lightrate-client": "file:../lightrate-client-javascript"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.0.0",
+    "express": "^4.18.2",
+    "typescript": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lightbourne-technologies/lightrate-client-express.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lightbourne-technologies/lightrate-client-express/issues"
+  },
+  "homepage": "https://github.com/lightbourne-technologies/lightrate-client-express#readme"
+}
+

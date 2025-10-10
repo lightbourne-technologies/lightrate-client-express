@@ -1,0 +1,30 @@
+# Source files
+src/
+
+# Development files
+tsconfig.json
+.gitignore
+.npmignore
+
+# Examples
+examples/
+
+# Tests
+test/
+*.test.ts
+*.test.js
+
+# CI/CD
+.github/
+.travis.yml
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+
