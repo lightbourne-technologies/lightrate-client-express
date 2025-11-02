@@ -24,9 +24,9 @@ declare global {
  */
 export interface ClientOptions {
   /**
-   * Size for local token buckets (default: 5)
+   * Default size for local token buckets (default: 5)
    */
-  localBucketSize?: number;
+  defaultLocalBucketSize?: number;
 
   /**
    * API request timeout in seconds (default: 30)

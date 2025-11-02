@@ -71,8 +71,8 @@ configure({
   
   // Optional: Client options
   clientOptions: {
-    // Size for local token buckets (default: 5)
-    localBucketSize: 10,
+    // Default size for local token buckets (default: 5)
+    defaultLocalBucketSize: 10,
     
     // API request timeout in seconds (default: 30)
     timeout: 30,
@@ -123,7 +123,7 @@ configure({
   apiKey: process.env.LIGHTRATE_API_KEY,
   applicationId: process.env.LIGHTRATE_APPLICATION_ID,
   clientOptions: {
-    localBucketSize: 10
+    defaultLocalBucketSize: 10
   }
 });
 
@@ -157,7 +157,7 @@ configure({
   apiKey: process.env.LIGHTRATE_API_KEY,
   applicationId: process.env.LIGHTRATE_APPLICATION_ID,
   clientOptions: {
-    localBucketSize: 10
+    defaultLocalBucketSize: 10
   }
 });
 
@@ -230,7 +230,7 @@ configure({
   apiKey: process.env.LIGHTRATE_API_KEY!,
   applicationId: process.env.LIGHTRATE_APPLICATION_ID!,
   clientOptions: {
-    localBucketSize: 10
+    defaultLocalBucketSize: 10
   }
 });
 
@@ -301,7 +301,7 @@ Configure the global LightRate client. Must be called before using middleware.
 - `options.apiKey` (string, required): Your LightRate API key
 - `options.applicationId` (string, required): Your LightRate Application ID
 - `options.clientOptions` (object, optional): Client configuration options
-  - `localBucketSize` (number): Bucket size (default: 5)
+  - `defaultLocalBucketSize` (number): Default bucket size (default: 5)
   - `timeout` (number): Request timeout in seconds (default: 30)
   - `retryAttempts` (number): Number of retry attempts (default: 3)
 

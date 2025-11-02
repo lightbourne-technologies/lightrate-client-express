@@ -18,13 +18,7 @@ configure({
   applicationId: process.env.LIGHTRATE_APPLICATION_ID || 'your_app_id',
   clientOptions: {
     defaultLocalBucketSize: 10,
-    timeout: 30,
-    bucketSizeConfigs: {
-      paths: {
-        '/api/admin/reports': 50,  // Larger bucket for expensive operations
-        '/api/public/status': 100   // Large bucket for status checks
-      }
-    }
+    timeout: 30
   }
 });
 

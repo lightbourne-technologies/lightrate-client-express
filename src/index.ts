@@ -48,17 +48,10 @@ export function configure(options: LightrateConfigureOptions): void {
   globalConfig = options;
   
   // Create or recreate the global client
-  // Map localBucketSize to the client's expected defaultLocalBucketSize
-  const clientOptions = options.clientOptions || {};
-  const mappedOptions = {
-    ...clientOptions,
-    defaultLocalBucketSize: clientOptions.localBucketSize
-  };
-  
   globalClient = new LightRateClient(
     options.apiKey,
     options.applicationId,
-    mappedOptions
+    options.clientOptions
   );
 }
 
