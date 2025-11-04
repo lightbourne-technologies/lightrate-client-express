@@ -1,5 +1,5 @@
 /**
- * Type definitions for lightrate-client-express
+ * Type definitions for lightrate-express
  */
 
 import { Request, Response, NextFunction } from 'express';

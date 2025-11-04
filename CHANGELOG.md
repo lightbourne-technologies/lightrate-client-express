@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [1.0.0] - 2025-10-10
 
 ### Added
-- Initial release of lightrate-client-express
+- Initial release of lightrate-express
 - Express middleware for LightRate API rate limiting
 - Singleton client architecture for shared token buckets
 - `configure()` function to initialize global client

@@ -15,20 +15,20 @@ Express middleware for LightRate API rate limiting with local token buckets. Thi
 ## Installation
 
 ```bash
-npm install lightrate-client-express
+npm install lightrate-express
 ```
 
 Or with yarn:
 
 ```bash
-yarn add lightrate-client-express
+yarn add lightrate-express
 ```
 
 ## Quick Start
 
 ```javascript
 const express = require('express');
-const { configure, lightrateMiddleware } = require('lightrate-client-express');
+const { configure, lightrateMiddleware } = require('lightrate-express');
 
 const app = express();
 
@@ -60,7 +60,7 @@ app.listen(3000);
 Before using the middleware, you must configure the global LightRate client with your API credentials:
 
 ```javascript
-const { configure } = require('lightrate-client-express');
+const { configure } = require('lightrate-express');
 
 configure({
   // Required: Your LightRate API key
@@ -114,7 +114,7 @@ Apply rate limiting to all routes:
 
 ```javascript
 const express = require('express');
-const { configure, lightrateMiddleware } = require('lightrate-client-express');
+const { configure, lightrateMiddleware } = require('lightrate-express');
 
 const app = express();
 
@@ -148,7 +148,7 @@ Create different middleware instances for different scenarios:
 
 ```javascript
 const express = require('express');
-const { configure, lightrateMiddleware } = require('lightrate-client-express');
+const { configure, lightrateMiddleware } = require('lightrate-express');
 
 const app = express();
 
@@ -221,7 +221,7 @@ app.listen(3000);
 
 ```typescript
 import express, { Request, Response } from 'express';
-import { configure, lightrateMiddleware, LightrateMiddlewareOptions } from 'lightrate-client-express';
+import { configure, lightrateMiddleware, LightrateMiddlewareOptions } from 'lightrate-express';
 
 const app = express();
 

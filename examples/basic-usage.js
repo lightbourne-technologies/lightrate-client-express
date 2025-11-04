@@ -1,5 +1,5 @@
 /**
- * Basic usage example for lightrate-client-express
+ * Basic usage example for lightrate-express
  * 
  * This example demonstrates how to set up the LightRate middleware
  * in a simple Express application with different rate limiting strategies.

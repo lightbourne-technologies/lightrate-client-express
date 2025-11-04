@@ -1,5 +1,5 @@
 {
-  "name": "lightrate-client-express",
+  "name": "lightrate-express",
   "version": "1.0.0",
   "description": "Express middleware for LightRate API rate limiting with local token buckets",
   "main": "dist/index.js",
